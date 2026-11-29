@@ -40,6 +40,119 @@
   }
   </script>
 
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "何年生から使えますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "小3〜小6 を中心に作っています。最初に学年を選ぶと、合った単元から始められます。低学年の先取りにも使えます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "中学受験をしない子でも使えますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "使えます。学校で習う内容の復習や、漢字・計算の練習としてもお使いいただけます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "無料でどこまで使えますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "各単元の最初のステップ(まなぶと問題)、算数の「計算」の単元、100 マス計算、パズル、一問一答カードの各単元 10 枚、漢字ドリルの 1・2 年生分が無料です。きろくは 30 日分を見られます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Plus の料金と、解約の方法は?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "年額 4,800 円(月あたり 400 円)または月額 480 円です。年額は最初の 7 日間が無料で、期間中に解約すれば料金はかかりません。解約は App Store のサブスクリプション設定からいつでもできます。詳しくは利用規約をご覧ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "きょうだいで使えますか? ファミリー共有は?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "月額・年額とも Apple のファミリー共有に対応しています。購入した方がファミリー共有をオンにしていれば、家族の端末でも追加料金なく Plus を使えます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "どの教科が入っていますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "算数 73 単元、国語 72 単元、理科 49 単元、社会 49 単元です。くわしくは教科をご覧ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ハムスターのおうちは無料ですか? 種は買えますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "おうちは無料で使えます。種は問題をといたときにだけもらえて、お金では買えません。家具・かべ紙・庭のものの交換は、Plus でなくても同じ種の数でできます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "広告は出ますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "出ません。アプリ内に広告やおすすめ商品の表示はありません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "アカウント登録は必要ですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不要です。氏名やメールアドレスをいただくことはありません。ダウンロードしてすぐに始められます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "学習の記録はどこに保存されますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "お使いの端末に保存されます。当方のサーバーには送りません。詳しくはプライバシーポリシーをご覧ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1 回にどれくらいの量を解きますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1 回 5 問から始められます(設定で 10・15・20 問にもできます)。やりたい日は、続けて何セットでも解けます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "まちがえたとき、すぐ答えが出てしまいませんか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "まちがえると、答えと式・図を見てから、同じ回の中でにた問題をもう一度解きます。日をあけてからも、同じ考え方の問題を出して確かめます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Android 版はありますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いまは iPhone・iPad のみです。"
+      }
+    }
+  ]
+}
+  </script>
+
   <style>
     :root {
       --bg: #FFF9ED;
@@ -146,6 +259,17 @@
     .shot .phone { max-width: 240px; margin: 0 auto 12px; border-radius: 28px; }
     .shot h4 { margin: 0 0 4px; font-size: 15px; font-weight: 800; }
     .shot p { margin: 0; font-size: 13px; color: var(--text-muted); }
+
+    /* おうち(2026-11 の 1.2.0 から) */
+    .ouchi-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 36px; align-items: center; }
+    .ouchi-grid > * { min-width: 0; }
+    .ouchi-story { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 26px 26px 22px; margin-bottom: 20px; }
+    .ouchi-story p { margin: 0 0 10px; font-size: 15px; line-height: 1.8; }
+    .ouchi-story .signature { margin: 0; font-size: 13px; color: var(--text-muted); text-align: right; }
+    .ouchi-points { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .ouchi-points li { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px 16px; font-size: 14px; line-height: 1.6; }
+    .ouchi-points li strong { display: block; font-size: 15px; }
+    .ouchi-grid .phone { margin: 0 auto; }
 
     /* 教科 */
     .subjects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
@@ -267,6 +391,7 @@
         .ctas { justify-content: center; }
       .steps { grid-template-columns: 1fr 1fr; }
       .shots { grid-template-columns: 1fr; }
+      .ouchi-grid { grid-template-columns: 1fr; }
       .subjects, .who, .plans { grid-template-columns: 1fr; }
       .safety { grid-template-columns: 1fr 1fr; }
       nav.top ul { display: none; }
@@ -314,6 +439,7 @@
       <ul>
         <li><a href="#maker">作った人</a></li>
         <li><a href="#how">学び方</a></li>
+        <li><a href="#ouchi">おうち</a></li>
         <li><a href="#subjects">教科</a></li>
         <li><a href="#price">料金</a></li>
         <li><a href="#faq">よくある質問</a></li>
@@ -411,6 +537,29 @@
     </div>
   </section>
 
+  <section id="ouchi">
+    <div class="wrap">
+      <h2>問題をといた分だけ、おうちが育つ。</h2>
+      <p class="section-lede">問題をとくと、ハムスターの種がもらえます。種を家具やかべ紙、庭のものと交換して、自分だけの部屋と庭をつくれます。</p>
+      <div class="ouchi-grid">
+        <div>
+          <div class="ouchi-story">
+            <p>娘に「なにか続けたくなる仕組みがほしい」と言われました。カード集めやガチャはいやで、ハムスターのおうちづくりがいい、と。</p>
+            <p>それで、といた分だけ種がもらえて、少しずつ部屋がにぎやかになる「おうち」を作りました。</p>
+            <p class="signature">— 中学受験の娘に伴走するパパ(MRCY)</p>
+          </div>
+          <ul class="ouchi-points">
+            <li><strong>種はお金では買えません</strong>もらえるのは、問題をといたときだけ。家具・かべ紙・庭のもの・部屋を広げるのは、Plus でなくても同じ種の数で交換できます。</li>
+            <li><strong>その日はじめてのセットは、種が多め</strong>開くだけでもらえる種はありません。毎日少しずつが、いちばん育ちます。</li>
+            <li><strong>節目ごとに記念</strong>解いた数・続けた日数・教科ごとの問題数で、記念がもらえます(全部のステップをひらく記念など、一部は Plus の教材が必要です)。</li>
+            <li><strong>これまでの分もプレゼント</strong>前から使っている人には、これまでといた問題の分の種をおくります。</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="./assets/09-ouchi.jpg" alt="ハムスターのおうちの画面。家具を置いた部屋と、ひまわりと木のさくのある庭" loading="lazy" width="720" height="1565"></div>
+      </div>
+    </div>
+  </section>
+
   <section id="subjects" class="tint">
     <div class="wrap">
       <h2>4 教科を、単元ごとに。</h2>
@@ -502,6 +651,7 @@
         <details><summary>Plus の料金と、解約の方法は?</summary><div class="faq-answer">年額 4,800 円(月あたり 400 円)または月額 480 円です。年額は最初の 7 日間が無料で、期間中に解約すれば料金はかかりません。解約は App Store のサブスクリプション設定からいつでもできます。詳しくは<a href="./terms-of-use/">利用規約</a>をご覧ください。</div></details>
         <details><summary>きょうだいで使えますか? ファミリー共有は?</summary><div class="faq-answer">月額・年額とも Apple のファミリー共有に対応しています。購入した方がファミリー共有をオンにしていれば、家族の端末でも追加料金なく Plus を使えます。</div></details>
         <details><summary>どの教科が入っていますか?</summary><div class="faq-answer">算数 73 単元、国語 72 単元、理科 49 単元、社会 49 単元です。くわしくは<a href="#subjects">教科</a>をご覧ください。</div></details>
+        <details><summary>ハムスターのおうちは無料ですか? 種は買えますか?</summary><div class="faq-answer">おうちは無料で使えます。種は問題をといたときにだけもらえて、お金では買えません。家具・かべ紙・庭のものの交換は、Plus でなくても同じ種の数でできます。</div></details>
         <details><summary>広告は出ますか?</summary><div class="faq-answer">出ません。アプリ内に広告やおすすめ商品の表示はありません。</div></details>
         <details><summary>アカウント登録は必要ですか?</summary><div class="faq-answer">不要です。氏名やメールアドレスをいただくことはありません。ダウンロードしてすぐに始められます。</div></details>
         <details><summary>学習の記録はどこに保存されますか?</summary><div class="faq-answer">お使いの端末に保存されます。当方のサーバーには送りません。詳しくは<a href="./privacy-policy/">プライバシーポリシー</a>をご覧ください。</div></details>
